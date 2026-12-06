@@ -1,0 +1,37 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="团子桌宠" Manufacturer="Tuanzi" Version="1.25.7" Language="2052" Codepage="936"
+           Scope="perUser" UpgradeCode="1b19483b-c39d-4012-a9a6-20c21ee3d98c">
+    <MajorUpgrade DowngradeErrorMessage="已经安装了更新版本的团子桌宠。" />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+    <Property Id="INSTALLFOLDER" Secure="yes">
+      <RegistrySearch Id="PreviousInstallFolder" Root="HKCU" Key="Software\Tuanzi\Desktop"
+                      Name="InstallLocation" Type="raw" Bitness="always64" />
+    </Property>
+
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="UserPrograms" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Tuanzi" />
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Directory Id="TuanziMenu" Name="团子桌宠" />
+    </StandardDirectory>
+
+    <Component Id="TuanziProgram" Directory="INSTALLFOLDER" Guid="d94af37a-f47b-495c-b9c7-6447c36402fa">
+      <File Id="MainExe" Source="$(var.ReleaseDir)\Tuanzi.exe" />
+      <File Id="RuntimeLicense" Source="$(var.ReleaseDir)\LICENSE-DOTNET.txt" />
+      <File Id="RuntimeNotices" Source="$(var.ReleaseDir)\ThirdPartyNotices.txt" />
+      <RegistryValue Root="HKCU" Key="Software\Tuanzi\Desktop" Name="InstallLocation"
+                     Value="[INSTALLFOLDER]" Type="string" KeyPath="yes" />
+    </Component>
+    <Component Id="TuanziStartMenu" Directory="TuanziMenu" Guid="cffc9abd-cbb4-4a0c-9465-14a353288666">
+      <Shortcut Id="StartTuanzi" Name="团子桌宠" Target="[INSTALLFOLDER]Tuanzi.exe" WorkingDirectory="INSTALLFOLDER" />
+      <RemoveFolder Id="RemoveTuanziMenu" On="uninstall" />
+      <RegistryValue Root="HKCU" Key="Software\Tuanzi\Desktop" Name="StartMenu" Value="1" Type="integer" KeyPath="yes" />
+    </Component>
+    <Feature Id="Tuanzi" Title="团子桌宠">
+      <ComponentRef Id="TuanziProgram" />
+      <ComponentRef Id="TuanziStartMenu" />
+    </Feature>
+  </Package>
+</Wix>

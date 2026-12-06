@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "revision": "1.23.2",
+  "promoCodes": [
+    { "code": "I Love Tuanzi", "coins": 1000 },
+    { "code": "Egg", "itemId": "egg", "quantity": 10 },
+    { "code": "Tuanzi", "wallpapers": true },
+    { "code": "端午粽子", "itemId": "festival_zongzi", "quantity": 20 },
+    { "code": "冬至饺子", "itemId": "festival_jiaozi", "quantity": 20 },
+    { "code": "蓝莓小汽车", "itemId": "festival_car", "quantity": 1 },
+    { "code": "新春醒狮", "itemId": "festival_lion", "quantity": 1 },
+    { "code": "元宵汤圆", "itemId": "festival_tangyuan", "quantity": 12 },
+    { "code": "清明青团", "itemId": "festival_qingtuan", "quantity": 12 },
+    { "code": "中秋月饼", "itemId": "festival_mooncake", "quantity": 12 },
+    { "code": "红金风车", "itemId": "festival_pinwheel", "quantity": 1 },
+    { "code": "新年星星", "itemId": "festival_star", "quantity": 1 }
+  ],
+  "homeId": "home",
+  "behavior": {
+    "repeatSeconds": 4,
+    "clicks": [
+      {"zone": "head", "options": [{"gesture": "headRub", "text": "团子闭上眼，仰头享受摸摸。"}, {"gesture": "headRub", "text": "团子眯着眼，把下巴轻轻抬高。"}, {"gesture": "headRub", "text": "团子闭着眼，舍不得挪开脑袋。"}]},
+      {"zone": "muzzle", "options": [{"gesture": "yawn", "text": "碰到鼻尖，团子打了个大哈欠。"}]},
+      {"zone": "back", "options": [{"gesture": "lie", "text": "团子舒舒服服地趴下了。"}]},
+      {"zone": "chest", "options": [{"gesture": "lie", "text": "团子把前爪伸出去，趴了下来。"}]},
+      {"zone": "paws", "options": [{"gesture": "shake", "text": "团子伸出前爪和你握手。"}]},
+      {"zone": "ears", "options": [{"gesture": "earFlick", "text": "团子的耳朵轻轻抖了两下。"}]},
+      {"zone": "rump", "options": [{"gesture": "sit", "text": "团子收拢后腿坐好了。"}]},
+      {"zone": "belly", "options": [{"gesture": "roll", "text": "团子翻过去，露出软软的肚皮。"}]}
+    ],
+    "idle": [
+      {"gesture": "sit", "weight": 4},
+      {"gesture": "lie", "weight": 4},
+      {"gesture": "scratch", "weight": 6},
+      {"gesture": "earFlick", "weight": 2},
+      {"gesture": "yawn", "weight": 3},
+      {"gesture": "stretch", "weight": 5},
+      {"gesture": "sniff", "weight": 6},
+      {"gesture": "listen", "weight": 6},
+      {"gesture": "yawn", "weight": 10, "mood": "困倦"},
+      {"gesture": "nap", "weight": 18, "mood": "困倦"},
+      {"gesture": "roll", "weight": 5, "mood": "开心"},
+      {"gesture": "roll", "weight": 2},
+      {"gesture": "shake", "weight": 4, "mood": "想要陪伴"}
+    ]
+  },
+  "care": { "bondHours": 500, "bondSecondsPerEffect": 45, "coinIntervalSeconds": 3600, "intervalCoins": 5,
+    "inactivitySeconds": 3600, "awakeDrainSeconds": 3600, "minimumSleepSeconds": 1800, "sleepRecoverySeconds": 30 },
+  "balance": {
+    "startingCoins": 25, "maxCoins": 9999999, "maxMeter": 100,
+    "petCooldownSeconds": 12, "playCooldownSeconds": 50, "restCooldownSeconds": 95,
+    "pet": { "coins": 0, "affection": 2, "joy": 5 },
+    "play": { "coins": 0, "affection": 3, "joy": 10, "energy": -7 },
+    "rest": { "energy": 18, "joy": 2 },
+    "minimumPlayEnergy": 1, "exploreEnergyCost": 9, "exploreAffection": 1, "exploreJoy": 2,
+    "defaultJoy": 72, "defaultEnergy": 80,
+    "tiredEnergy": 22, "quietJoy": 36, "cheerfulJoy": 80, "diaryLimit": 240, "memoLimit": 240
+  },
+  "items": [
+    { "id": "biscuit", "illustration": "biscuit", "name": "南瓜小饼干", "description": "酥脆的团子零食。喂食能补充体力和心情。", "kind": "food", "price": 8, "maxQuantity": 20, "feedAnimation": "feed_biscuit", "effect": { "affection": 2, "joy": 7, "energy": 12 } },
+    { "id": "berry", "illustration": "berry", "name": "蓝莓小酥", "description": "一小口甜味，让团子更开心。", "kind": "food", "price": 15, "maxQuantity": 20, "feedAnimation": "feed_berry", "effect": { "affection": 5, "joy": 13, "energy": 8 } },
+    { "id": "chicken_bites", "illustration": "chicken_bites", "name": "原味鸡肉丁", "description": "切成小块，团子叼起来一口一个。", "kind": "food", "price": 7, "maxQuantity": 20, "feedAnimation": "feed_chicken", "effect": { "affection": 2, "joy": 4, "energy": 9 } },
+    { "id": "sweet_potato", "illustration": "sweet_potato", "name": "红薯软条", "description": "团子会慢慢嚼，适合外出回来补体力。", "kind": "food", "price": 12, "maxQuantity": 20, "feedAnimation": "feed_sweet_potato", "effect": { "affection": 2, "joy": 6, "energy": 18 } },
+    { "id": "goat_milk", "illustration": "goat_milk", "name": "羊奶小杯", "description": "盛在浅碟里，团子会低头舔着喝。", "kind": "food", "price": 18, "maxQuantity": 12, "feedAnimation": "feed_goat_milk", "effect": { "affection": 5, "joy": 10, "energy": 15 } },
+    { "id": "blue_ball", "illustration": "blue_ball", "name": "蓝色小球", "description": "团子熟悉的蓝色小球。", "kind": "toy", "price": 26, "maxQuantity": 1, "effect": { "joy": 5 } },
+    { "id": "orange_ball", "illustration": "orange_ball", "name": "橙色弹力球", "description": "暖橙色的软球，落到桌面上很好找。", "kind": "toy", "price": 34, "maxQuantity": 1, "appearance": { "shape": "ball", "color": "#DB752B" }, "effect": { "affection": 2, "joy": 8 } },
+    { "id": "mint_disc", "illustration": "mint_disc", "name": "薄荷飞盘", "description": "轻薄的圆盘，扔出去让团子叼回来。", "kind": "toy", "price": 42, "maxQuantity": 1, "appearance": { "shape": "disc", "color": "#57A88A" }, "effect": { "affection": 1, "joy": 11 } },
+    { "id": "purple_rope", "illustration": "purple_rope", "name": "紫色绳结", "description": "两头打结的小棉绳，团子叼着正合适。", "kind": "toy", "price": 30, "maxQuantity": 1, "appearance": { "shape": "rope", "color": "#8867AA" }, "effect": { "affection": 4, "joy": 4 } },
+    {"id": "festival_zongzi", "illustration": "festival_zongzi", "name": "端午小粽子", "description": "粽叶包着软糯的小团子专属点心。", "kind": "food", "price": 0, "maxQuantity": 999, "giftOnly": true, "effect": {"affection": 2, "joy": 8, "energy": 12}, "feedAnimation": "feed_zongzi"},
+    {"id": "festival_jiaozi", "illustration": "festival_jiaozi", "name": "冬至团圆饺", "description": "热乎乎的一碟小饺子，陪团子过冬至。", "kind": "food", "price": 0, "maxQuantity": 999, "giftOnly": true, "effect": {"affection": 2, "joy": 10, "energy": 14}, "feedAnimation": "feed_jiaozi"},
+    {"id": "festival_car", "illustration": "festival_car", "name": "蓝莓小汽车", "description": "儿童节收到的蓝色玩具车，可以反复抛给团子。", "kind": "toy", "price": 0, "maxQuantity": 1, "giftOnly": true, "effect": {"affection": 2, "joy": 8, "energy": 0}},
+    {"id": "festival_lion", "illustration": "festival_lion", "name": "小醒狮玩偶", "description": "春节收到的小醒狮，红绒绒的脑袋很好叼。", "kind": "toy", "price": 0, "maxQuantity": 1, "giftOnly": true, "effect": {"affection": 3, "joy": 10, "energy": 0}},
+    {"id": "festival_tangyuan", "illustration": "festival_tangyuan", "name": "元宵小汤圆", "description": "圆滚滚的元宵点心，一小颗刚刚好。", "kind": "food", "price": 0, "maxQuantity": 999, "giftOnly": true, "effect": {"affection": 3, "joy": 9, "energy": 10}, "feedAnimation": "feed_tangyuan"},
+    {"id": "festival_qingtuan", "illustration": "festival_qingtuan", "name": "清明青团", "description": "软软糯糯的青团，是春天的点心。", "kind": "food", "price": 0, "maxQuantity": 999, "giftOnly": true, "effect": {"affection": 2, "joy": 7, "energy": 11}, "feedAnimation": "feed_qingtuan"},
+    {"id": "festival_mooncake", "illustration": "festival_mooncake", "name": "桂花小月饼", "description": "带浅浅桂花香的小月饼，陪团子看月亮。", "kind": "food", "price": 0, "maxQuantity": 999, "giftOnly": true, "effect": {"affection": 3, "joy": 12, "energy": 12}, "feedAnimation": "feed_mooncake"},
+    {"id": "festival_pinwheel", "illustration": "festival_pinwheel", "name": "红金小风车", "description": "国庆收到的红金风车玩具，可以扔出去让团子追。", "kind": "toy", "price": 0, "maxQuantity": 1, "giftOnly": true, "effect": {"affection": 2, "joy": 9, "energy": 0}},
+    {"id": "festival_star", "illustration": "festival_star", "name": "新年星星玩偶", "description": "元旦送给团子的蓝白星星玩偶。", "kind": "toy", "price": 0, "maxQuantity": 1, "giftOnly": true, "effect": {"affection": 2, "joy": 7, "energy": 0}},
+    { "id": "egg", "illustration": "egg", "name": "鸡蛋", "description": "用兑换码获得的水煮鸡蛋。", "kind": "food", "price": 0, "maxQuantity": 999, "giftOnly": true, "feedAnimation": "feed_egg", "effect": { "affection": 1, "joy": 5, "energy": 8 } }
+  ],
+  "places": [
+    {"id": "home", "name": "窗边小窝", "description": "熟悉的毯子和窗台上的阳光。适合团子刚出门时活动。", "accent": "#B47551", "requiredAffection": 0, "rewardCoins": 0, "cooldownSeconds": 75, "eventChancePercent": 65, "events": ["sunbeam", "feather"], "scene": {"artwork": 1, "action": "rest", "ground": 0.84}},
+    {"id": "garden", "name": "邻家花园", "description": "沿着小径找找花香和新朋友。", "accent": "#477660", "requiredAffection": 8, "rewardCoins": 0, "cooldownSeconds": 100, "eventChancePercent": 75, "events": ["feather", "puddle", "lavender"], "scene": {"artwork": 2, "action": "sniff", "ground": 0.84}},
+    {"id": "snow", "name": "雪地小径", "description": "团子记得的雪天。回头能看到一串短短的爪印。", "accent": "#4F6F86", "requiredAffection": 20, "rewardCoins": 0, "cooldownSeconds": 140, "eventChancePercent": 85, "events": ["snowprint", "feather", "snow_crunch"], "scene": {"artwork": 3, "action": "hop", "ground": 0.84}},
+    {"id": "river", "name": "河畔栈道", "description": "河风拂过木栈道，芦苇后偶尔传来一点水声。", "accent": "#477776", "requiredAffection": 28, "rewardCoins": 0, "cooldownSeconds": 110, "eventChancePercent": 82, "events": ["ripples", "reed_song"], "scene": {"artwork": 4, "action": "listen", "ground": 0.83}},
+    {"id": "maple", "name": "落叶巷", "description": "枫叶盖住了小径，走过去会听见细细的沙沙声。", "accent": "#A45F40", "requiredAffection": 44, "rewardCoins": 0, "cooldownSeconds": 125, "eventChancePercent": 86, "events": ["leaf_path", "acorn"], "scene": {"artwork": 5, "action": "walk", "ground": 0.83}},
+    {"id": "meadow", "name": "萤火草甸", "description": "天色暗下来以后，草丛边开始亮起一小点一小点的灯。", "accent": "#575482", "requiredAffection": 65, "rewardCoins": 0, "cooldownSeconds": 140, "eventChancePercent": 88, "events": ["moonrise", "fireflies"], "scene": {"artwork": 6, "action": "listen", "ground": 0.84, "light": 0.82}}
+  ],
+  "events": [
+    {"id": "sunbeam", "title": "暖暖的太阳斑", "description": "团子在窗边发现一块温暖的光斑。", "weight": 3, "choices": [
+      {"id": "rest", "label": "躺一会儿", "result": "晒了会儿太阳，团子的体力恢复了一些。", "effect": {"energy": 11, "joy": 3}, "countsAsRest": true, "illustration": 1, "action": "rest"},
+      {"id": "watch", "label": "一起看窗外", "result": "你们安静地看了一会儿窗外。", "effect": {"affection": 3, "joy": 5}, "illustration": 13, "action": "sit"}
+    ] },
+    {"id": "feather", "title": "一片羽毛", "description": "一片羽毛落在团子的鼻尖前。", "weight": 3, "choices": [
+      {"id": "follow", "label": "陪团子追羽毛", "result": "羽毛又被风吹走了，团子玩得很开心。", "effect": {"joy": 8, "affection": 2, "energy": -2}, "illustration": 2, "action": "hop"},
+      {"id": "leave", "label": "留在原地", "result": "团子轻轻嗅了一下，继续散步。", "effect": {"joy": 3}, "illustration": 15, "action": "sniff"}
+    ] },
+    {"id": "puddle", "title": "小水洼", "description": "花园的小路上出现了一个映着天空的水洼。", "weight": 2, "choices": [
+      {"id": "splash", "label": "跳过去", "result": "团子轻巧地跳过了水洼，高兴地抖了抖耳朵。", "effect": {"joy": 8}, "illustration": 3, "action": "hop"},
+      {"id": "around", "label": "绕过去", "result": "团子踩着石板，干干净净地走过去。", "effect": {"affection": 2}, "illustration": 14, "action": "walk"},
+      {"id": "paw", "label": "抬爪试试水", "result": "团子抬起一只前爪，碰了碰水洼边缘。", "effect": {"joy": 5}, "illustration": 6, "action": "play"}
+    ] },
+    {"id": "snowprint", "title": "雪地爪印", "description": "团子转过身，看见雪地里的梅花形脚印。", "weight": 3, "choices": [
+      {"id": "remember", "label": "记下这一刻", "result": "你把这个雪天写进了陪伴日记。", "effect": {"affection": 4, "joy": 5}, "illustration": 4, "action": "sniff"},
+      {"id": "home", "label": "去雪松下歇歇", "result": "团子找了棵背风的雪松，在树下趴了一会儿。", "effect": {"energy": 15}, "countsAsRest": true, "illustration": 13, "action": "rest"}
+    ] },
+    {"id": "lavender", "title": "花丛里的嗡嗡声", "description": "一只蜜蜂在薰衣草丛里忙碌。团子停在花道边，轻轻翕动鼻子。", "weight": 3, "choices": [
+      {"id": "smell", "label": "在花道边闻一闻", "result": "团子隔着花丛闻了闻，鼻尖沾到一点花香。", "effect": {"joy": 6}, "illustration": 5, "action": "sniff"},
+      {"id": "listen", "label": "听它飞远", "result": "团子竖起两只耳朵，直到嗡嗡声飞过篱笆。", "effect": {"affection": 2, "joy": 2}, "illustration": 8, "action": "listen"}
+    ] },
+    {"id": "snow_crunch", "title": "咯吱咯吱的雪", "description": "路中央有一层刚压实的雪，踩上去会发出清脆的响声。", "weight": 4, "choices": [
+      {"id": "trot", "label": "踩出一串小脚印", "result": "团子蹦过浅雪，留下一串圆滚滚的小爪印。", "effect": {"joy": 7, "energy": -2}, "illustration": 4, "action": "hop"},
+      {"id": "pause", "label": "在背风处歇歇", "result": "团子在树后找了个背风的位置，伸展开短短的前腿。", "effect": {"energy": 9, "joy": 2}, "illustration": 13, "action": "rest", "countsAsRest": true}
+    ] },
+    {"id": "ripples", "title": "水面起了圈圈", "description": "一片小叶子飘在岸边，水纹一圈圈推开。", "weight": 4, "choices": [
+      {"id": "watch", "label": "蹲在栈道上看水纹", "result": "团子坐在木板上，看着叶子顺水漂走。", "effect": {"affection": 2, "joy": 4}, "illustration": 7, "action": "sit"},
+      {"id": "follow", "label": "沿着栈道跟一小段", "result": "团子踩着木板小跑，追了一会儿水面上的影子。", "effect": {"joy": 7, "energy": -2}, "illustration": 14, "action": "walk"}
+    ] },
+    {"id": "reed_song", "title": "风过芦苇", "description": "岸边的芦苇随风摇晃，叶子相碰像在轻轻打拍子。", "weight": 3, "choices": [
+      {"id": "hear", "label": "停下来听风", "result": "团子侧着脑袋听了一会儿，耳朵跟着声音转了转。", "effect": {"affection": 2, "joy": 4}, "illustration": 8, "action": "listen"},
+      {"id": "rest", "label": "找片干燥的木板小憩", "result": "团子在晒暖的木板上趴下来，舒服地眯起了眼。", "effect": {"energy": 12, "joy": 2}, "illustration": 13, "action": "rest", "countsAsRest": true}
+    ] },
+    {"id": "leaf_path", "title": "踩进落叶堆", "description": "一阵风吹过来，把枫叶推成了蓬松的一小堆。", "weight": 4, "choices": [
+      {"id": "jump", "label": "跳过落叶堆", "result": "团子压低前腿轻轻一跳，落下时把枫叶踩得沙沙响。", "effect": {"joy": 8, "energy": -3}, "illustration": 9, "action": "hop"},
+      {"id": "nose", "label": "低头看看叶子", "result": "团子把鼻子凑过去，认真辨认每一片叶子的味道。", "effect": {"affection": 2, "joy": 3}, "illustration": 15, "action": "sniff"}
+    ] },
+    {"id": "acorn", "title": "滚远了的橡果", "description": "有颗橡果从路沿滚下来，在团子面前停住了。", "weight": 3, "choices": [
+      {"id": "sniff", "label": "凑过去闻橡果", "result": "团子嗅了嗅这颗小橡果，绕过它继续逛。", "effect": {"joy": 4}, "illustration": 10, "action": "sniff"},
+      {"id": "step", "label": "沿路伸伸腿", "result": "团子伸了个懒腰，慢慢沿落叶巷往前走。", "effect": {"energy": 7, "joy": 2}, "illustration": 14, "action": "stretch"}
+    ] },
+    {"id": "moonrise", "title": "草甸上月亮升起", "description": "一轮月亮越过远处的树梢。风小了，草丛也慢慢安静下来。", "weight": 3, "choices": [
+      {"id": "gaze", "label": "和团子一起看月亮", "result": "团子坐在你身边，仰头望着安静的月亮。", "effect": {"affection": 3, "joy": 5}, "illustration": 11, "action": "sit"},
+      {"id": "rest", "label": "在草边休息一会儿", "result": "团子把脑袋搁在前爪上，慢慢平静下来。", "effect": {"energy": 12, "joy": 3}, "illustration": 13, "action": "rest", "countsAsRest": true}
+    ] },
+    {"id": "fireflies", "title": "几盏会飞的灯", "description": "草丛边亮起了几点光，一闪一闪，像是夏夜的星星掉了下来。", "weight": 4, "choices": [
+      {"id": "watch", "label": "静静看萤火虫", "result": "团子竖着耳朵停在原地，看几颗小小的光飘过。", "effect": {"affection": 2, "joy": 5}, "illustration": 12, "action": "listen"},
+      {"id": "step", "label": "跟着小光点走几步", "result": "团子轻快地走了两步，就停下来让萤火虫飞回草丛。", "effect": {"joy": 8, "energy": -2}, "illustration": 16, "action": "walk"}
+    ] }
+  ],
+  "achievements": [
+    {"id": "hello", "name": "掌心有暖意", "description": "累计抚摸团子 20 次。", "metric": "pet", "target": 20, "rewardCoins": 25, "group": "日常陪伴", "legacyTarget": 1, "illustration": 1},
+    {"id": "snack_friend", "name": "饭点见", "description": "累计喂食 30 次。", "metric": "feed", "target": 30, "rewardCoins": 40, "group": "团子的餐桌", "legacyTarget": 3, "illustration": 2},
+    {"id": "little_explorer", "name": "第一枚指南针", "description": "成功探索 30 次。", "metric": "explore", "target": 30, "rewardCoins": 50, "group": "外出探索", "legacyTarget": 3, "illustration": 3},
+    {"id": "playmate", "name": "球滚过来了", "description": "陪团子玩耍 25 次。", "metric": "play", "target": 25, "rewardCoins": 50, "group": "玩耍", "legacyTarget": 4, "illustration": 4},
+    {"id": "companion_ten", "name": "最熟悉的一双手", "description": "累计抚摸团子 100 次。", "metric": "pet", "target": 100, "rewardCoins": 80, "group": "日常陪伴", "hidden": false, "legacyTarget": 10, "illustration": 5},
+    {"id": "head_pat", "name": "再摸一下头", "description": "与团子的额头或耳朵互动 30 次。", "metric": "head", "target": 30, "rewardCoins": 40, "group": "日常陪伴", "hidden": false, "legacyTarget": 3, "illustration": 6},
+    {"id": "nose_hello", "name": "鼻尖碰个面", "description": "与团子的鼻尖互动 30 次。", "metric": "muzzle", "target": 30, "rewardCoins": 40, "group": "日常陪伴", "hidden": false, "legacyTarget": 3, "illustration": 7},
+    {"id": "back_five", "name": "顺毛专员", "description": "与团子的背或屁股互动 40 次。", "metric": "back", "target": 40, "rewardCoins": 45, "group": "日常陪伴", "hidden": false, "legacyTarget": 5, "illustration": 8},
+    {"id": "chest_five", "name": "肚皮通行证", "description": "与团子的胸口或腹部互动 40 次。", "metric": "chest", "target": 40, "rewardCoins": 45, "group": "日常陪伴", "hidden": false, "legacyTarget": 5, "illustration": 9},
+    {"id": "paw_friend", "name": "握爪为约", "description": "与团子的前爪互动 30 次。", "metric": "paws", "target": 30, "rewardCoins": 40, "group": "日常陪伴", "hidden": false, "legacyTarget": 3, "illustration": 10},
+    {"id": "well_rested", "name": "晒太阳的空档", "description": "在探索中选择休息 20 次。", "metric": "rest", "target": 20, "rewardCoins": 60, "group": "外出探索", "hidden": false, "legacyTarget": 3, "illustration": 11},
+    {"id": "traveller", "name": "背包里有风", "description": "带团子切换地点 20 次。", "metric": "travel", "target": 20, "rewardCoins": 60, "group": "外出探索", "hidden": false, "legacyTarget": 3, "illustration": 12},
+    {"id": "ball_collector", "name": "草地上的冠军", "description": "陪团子玩耍 150 次。", "metric": "play", "target": 150, "rewardCoins": 160, "group": "玩耍", "hidden": true, "legacyTarget": 12, "illustration": 13},
+    {"id": "long_walks", "name": "等一条新小路", "description": "成功探索 120 次。", "metric": "explore", "target": 120, "rewardCoins": 145, "group": "外出探索", "hidden": true, "legacyTarget": 12, "illustration": 14},
+    {"id": "five_hours", "name": "一盏灯的时间", "description": "累计陪伴 5 小时。", "metric": "hangoutHours", "target": 5, "rewardCoins": 35, "group": "长久陪伴", "illustration": 15},
+    {"id": "fifty_hours", "name": "窗边留了个位", "description": "累计陪伴 50 小时。", "metric": "hangoutHours", "target": 50, "rewardCoins": 180, "group": "长久陪伴", "illustration": 16},
+    {"id": "five_hundred_hours", "name": "五百个小时的家", "description": "累计陪伴 500 小时。", "metric": "hangoutHours", "target": 500, "rewardCoins": 800, "group": "长久陪伴", "illustration": 17},
+    {"id": "full_bond", "name": "这里就是家", "description": "团子已经把这里当成家。", "metric": "bondLevel", "target": 100, "rewardCoins": 550, "group": "长久陪伴", "hidden": true, "illustration": 18},
+    {"id": "sleep_ten", "name": "十个好觉", "description": "团子自然睡醒 10 次。", "metric": "sleep", "target": 10, "rewardCoins": 100, "group": "长久陪伴", "illustration": 19},
+    {"id": "familiar_touch", "name": "手心里的小团子", "description": "累计抚摸团子 250 次。", "metric": "pet", "target": 250, "rewardCoins": 130, "group": "日常陪伴", "illustration": 20},
+    {"id": "snack_chef", "name": "零食盘总是满的", "description": "累计喂食 100 次。", "metric": "feed", "target": 100, "rewardCoins": 95, "group": "团子的餐桌", "illustration": 21},
+    {"id": "feast_300", "name": "团子的拿手菜单", "description": "累计喂食 300 次。", "metric": "feed", "target": 300, "rewardCoins": 195, "group": "团子的餐桌", "illustration": 22},
+    {"id": "fetch_veteran", "name": "接球搭档", "description": "陪团子玩耍 300 次。", "metric": "play", "target": 300, "rewardCoins": 240, "group": "玩耍", "illustration": 23},
+    {"id": "compass_pro", "name": "地图走出毛边了", "description": "成功探索 300 次。", "metric": "explore", "target": 300, "rewardCoins": 235, "group": "外出探索", "illustration": 24},
+    {"id": "roads_80", "name": "每个路口都闻过", "description": "带团子切换地点 80 次。", "metric": "travel", "target": 80, "rewardCoins": 120, "group": "外出探索", "illustration": 25},
+    {"id": "market_regular", "name": "店里认得这只狗", "description": "在商店成功购买 15 次。", "metric": "buy", "target": 15, "rewardCoins": 30, "group": "商店常客", "illustration": 26},
+    {"id": "market_patron", "name": "拎着一袋好东西", "description": "在商店成功购买 60 次。", "metric": "buy", "target": 60, "rewardCoins": 75, "group": "商店常客", "illustration": 27},
+    {"id": "sleep_thirty", "name": "梦里也在摇尾巴", "description": "团子自然睡醒 30 次。", "metric": "sleep", "target": 30, "rewardCoins": 170, "group": "长久陪伴", "illustration": 28},
+    {"id": "hours_125", "name": "时钟走了好几圈", "description": "累计陪伴 125 小时。", "metric": "hangoutHours", "target": 125, "rewardCoins": 270, "group": "长久陪伴", "illustration": 29},
+    {"id": "hours_250", "name": "一半日光，一半月色", "description": "累计陪伴 250 小时。", "metric": "hangoutHours", "target": 250, "rewardCoins": 420, "group": "长久陪伴", "illustration": 30},
+    {"id": "rest_sixty", "name": "小路尽头有暖阳", "description": "在探索中选择休息 60 次。", "metric": "rest", "target": 60, "rewardCoins": 130, "group": "外出探索", "hidden": true, "illustration": 31},
+    {"id": "paw_expert", "name": "首席握爪官", "description": "与团子的前爪互动 150 次。", "metric": "paws", "target": 150, "rewardCoins": 115, "group": "日常陪伴", "illustration": 32}
+  ],
+  "festivals": [
+    {"id": "new_year", "name": "元旦", "calendar": "gregorian", "month": 1, "day": 1, "itemId": "festival_star", "quantity": 1},
+    {"id": "spring_festival", "name": "春节", "calendar": "lunar", "month": 1, "day": 1, "itemId": "festival_lion", "quantity": 1},
+    {"id": "lantern_festival", "name": "元宵节", "calendar": "lunar", "month": 1, "day": 15, "itemId": "festival_tangyuan", "quantity": 12},
+    {"id": "qingming", "name": "清明节", "calendar": "solarTerm", "month": 4, "day": 0, "itemId": "festival_qingtuan", "quantity": 12, "daysByYear": {
+      "2026": 5, "2027": 5, "2028": 4, "2029": 4, "2030": 5, "2031": 5, "2032": 4, "2033": 4, "2034": 5, "2035": 5,
+      "2036": 4, "2037": 4, "2038": 5, "2039": 5, "2040": 4, "2041": 4, "2042": 4, "2043": 5, "2044": 4, "2045": 4,
+      "2046": 4, "2047": 5, "2048": 4, "2049": 4, "2050": 4, "2051": 5, "2052": 4, "2053": 4, "2054": 4, "2055": 5,
+      "2056": 4, "2057": 4, "2058": 4, "2059": 5, "2060": 4, "2061": 4, "2062": 4, "2063": 5, "2064": 4, "2065": 4,
+      "2066": 4, "2067": 5, "2068": 4, "2069": 4, "2070": 4, "2071": 5, "2072": 4, "2073": 4, "2074": 4, "2075": 4,
+      "2076": 4, "2077": 4, "2078": 4, "2079": 4, "2080": 4, "2081": 4, "2082": 4, "2083": 4, "2084": 4, "2085": 4,
+      "2086": 4, "2087": 4, "2088": 4, "2089": 4, "2090": 4, "2091": 4, "2092": 4, "2093": 4, "2094": 4, "2095": 4,
+      "2096": 4, "2097": 4, "2098": 4, "2099": 4, "2100": 5
+    }},
+    {"id": "labour_day", "name": "劳动节", "calendar": "gregorian", "month": 5, "day": 1, "itemId": "goat_milk", "quantity": 8},
+    {"id": "childrens_day", "name": "儿童节", "calendar": "gregorian", "month": 6, "day": 1, "itemId": "festival_car", "quantity": 1},
+    {"id": "dragon_boat", "name": "端午节", "calendar": "lunar", "month": 5, "day": 5, "itemId": "festival_zongzi", "quantity": 20},
+    {"id": "mid_autumn", "name": "中秋节", "calendar": "lunar", "month": 8, "day": 15, "itemId": "festival_mooncake", "quantity": 12},
+    {"id": "national_day", "name": "国庆节", "calendar": "gregorian", "month": 10, "day": 1, "itemId": "festival_pinwheel", "quantity": 1},
+    {"id": "winter_solstice", "name": "冬至", "calendar": "solarTerm", "month": 12, "day": 0, "itemId": "festival_jiaozi", "quantity": 20, "daysByYear": {
+      "2026": 22, "2027": 22, "2028": 21, "2029": 21, "2030": 22, "2031": 22, "2032": 21, "2033": 21, "2034": 22, "2035": 22,
+      "2036": 21, "2037": 21, "2038": 22, "2039": 22, "2040": 21, "2041": 21, "2042": 22, "2043": 22, "2044": 21, "2045": 21,
+      "2046": 22, "2047": 22, "2048": 21, "2049": 21, "2050": 22, "2051": 22, "2052": 21, "2053": 21, "2054": 22, "2055": 22,
+      "2056": 21, "2057": 21, "2058": 21, "2059": 22, "2060": 21, "2061": 21, "2062": 21, "2063": 22, "2064": 21, "2065": 21,
+      "2066": 21, "2067": 22, "2068": 21, "2069": 21, "2070": 21, "2071": 22, "2072": 21, "2073": 21, "2074": 21, "2075": 22,
+      "2076": 21, "2077": 21, "2078": 21, "2079": 22, "2080": 21, "2081": 21, "2082": 21, "2083": 22, "2084": 21, "2085": 21,
+      "2086": 21, "2087": 22, "2088": 21, "2089": 21, "2090": 21, "2091": 21, "2092": 21, "2093": 21, "2094": 21, "2095": 21,
+      "2096": 21, "2097": 21, "2098": 21, "2099": 21, "2100": 22
+    }}
+  ]
+}

@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <StartupObject>Tuanzi.Checks</StartupObject>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/open-gift-v1.png" LogicalName="Tuanzi.open-gift.png" />
+    <EmbeddedResource Include="../../assets/wallpapers/*.jpg" LogicalName="Tuanzi.wallpaper.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/entrance-v1.png" LogicalName="Tuanzi.entrance.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/entrance-motion-v2.png" LogicalName="Tuanzi.entrance-motion.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/entrance-steps-v3.png" LogicalName="Tuanzi.entrance-steps.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/entrance-march-v4.png" LogicalName="Tuanzi.entrance-march.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/snore-v1.wav" LogicalName="Tuanzi.snore.wav" />
+    <Compile Include="../../src/Tuanzi/*.cs" />
+    <Compile Include="../../prototypes/p1-desktop/LayeredSurface.cs" />
+    <EmbeddedResource Include="../../src/Tuanzi/Content/catalog.json" LogicalName="Tuanzi.catalog.json" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/motion-v2.png" LogicalName="Tuanzi.motion.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/interactions-v2.png" LogicalName="Tuanzi.interactions.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/desktop-actions-v3.png" LogicalName="Tuanzi.desktop-actions.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/drag-left-v4.png" LogicalName="Tuanzi.drag-left.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/food-v3.png" LogicalName="Tuanzi.food.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/market-food-v1.png" LogicalName="Tuanzi.market-food.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/festival-food-1-v1.png" LogicalName="Tuanzi.festival-food-1.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/festival-food-2-v1.png" LogicalName="Tuanzi.festival-food-2.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/market-illustrations-v1.png" LogicalName="Tuanzi.market-illustrations.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/festival-illustrations-v1.png" LogicalName="Tuanzi.festival-illustrations.png" />
+    <EmbeddedResource Include="../../prototypes/p1-desktop/pet.png" LogicalName="Tuanzi.standing.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/touch-left-v1.png" LogicalName="Tuanzi.touch-left.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/touch-scratch-roll-v1.png" LogicalName="Tuanzi.scratch-roll.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/body-reactions-v1.png" LogicalName="Tuanzi.body-reactions.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/achievements-1-v1.png" LogicalName="Tuanzi.achievement-1.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/achievements-2-v1.png" LogicalName="Tuanzi.achievement-2.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/outing-scenes-1-v1.png" LogicalName="Tuanzi.outing-scenes-1.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/outing-scenes-2-v1.png" LogicalName="Tuanzi.outing-scenes-2.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/outing-options-v1.png" LogicalName="Tuanzi.outing-options.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/home-artwork-v1.png" LogicalName="Tuanzi.home-artwork.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/shop-banner-tuanzi-v3.png" LogicalName="Tuanzi.shop-banner.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/stroll-transitions-v1.png" LogicalName="Tuanzi.stroll-transitions.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/stroll-gait-v1.png" LogicalName="Tuanzi.stroll-gait.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/idle-rest-v1.png" LogicalName="Tuanzi.idle-rest.png" />
+    <EmbeddedResource Include="../../src/Tuanzi/Assets/idle-curious-v1.png" LogicalName="Tuanzi.idle-curious.png" />
+  </ItemGroup>
+</Project>
