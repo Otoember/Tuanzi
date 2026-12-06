@@ -4,7 +4,7 @@
 
 | 编号 | 任务 | 状态 | 依赖/下一步 |
 |---|---|---|---|
-| P0-001 | [工程管理基线](P0-001-engineering-baseline.md) | REVIEW | 用户人工审核，决定是否初始提交 |
+| P0-001 | [工程管理基线](P0-001-engineering-baseline.md) | REVIEW | 保留历史审核记录，公开发布见 P6-002 |
 | P0-002 | [七仓库源码调研](P0-002-github-source-research.md) | REVIEW | 报告与 PROPOSED 架构建议待人工审核 |
 | P0-003 | [数据驱动开发规范](P0-003-data-driven-design.md) | REVIEW | 配置、存档与验收规范待人工审核 |
 | P1-001 | [Windows 桌面原型](P1-001-desktop-prototype.md) | REVIEW | 四项本机桌面验证通过，待用户试用 |
@@ -48,6 +48,7 @@
 | P4-034 | [恢复团子头像并发布分享包](P4-034-share-release-icon.md) | REVIEW | 1.25.6 便携版，原头像与 ZIP 解压启动检查通过 |
 | P4-035 | [消除陪伴日记及小窝切页闪烁](P4-035-diary-switch-paint.md) | REVIEW | 1.25.8 便携版与分享 ZIP，全页面切页合成呈现、快捷方式与解压启动回归通过，待试用 |
 | P6-001 | [Windows 首版交付](P6-001-windows-release.md) | REVIEW | 便携版、安装包及动画预览已交付，本机验证记录齐备 |
+| P6-002 | [GitHub 公开发布](P6-002-github-public-release.md) | REVIEW | 公开源码、素材及 v1.25.8 下载已核对 |
 
 
 ## 状态与转换
@@ -66,4 +67,4 @@ AI 自述完成不构成 DONE 依据。人工门槛由实际审核人填写，�
 
 ## 后续候选
 
-OpenViking 项目隔离验收、Superpowers 安装与加载验证、初始提交仍待后续处理。获得范围后按模板登记，避免把路线图候选误当成 READY。
+OpenViking 项目隔离验收和 Superpowers 安装与加载验证留待后续处理。获得范围后按模板登记。

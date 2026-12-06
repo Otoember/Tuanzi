@@ -1,19 +1,19 @@
 # 项目状态总表
 
-更新日期为 2026-11-26。当前交付为 Windows 1.25.8 便携版。详细任务状态以 [任务台账](tasks/README.md) 及对应任务记录为准。近期变更见 [开发与发布经验](tuanzi-development-experience-2026-11-26.md)。
+更新日期为 2026-12-06。当前交付为 Windows 1.25.8 便携试用版。详细任务状态以 [任务台账](tasks/README.md) 及对应任务记录为准。近期变更见 [开发与发布经验](tuanzi-development-experience-2026-11-26.md)。
 
 | 项目 | 状态 |
 |---|---|
 | 已完成工作 | 工程基线、源码对照、架构规范、Windows 双候选原型和本地首版 |
-| 本次交付 | 消除陪伴日记及小窝各页面切换闪烁，更新根目录快捷方式并打包 1.25.8 便携分享 ZIP |
-| 当前任务 | [P4-035](tasks/P4-035-diary-switch-paint.md) 处于 REVIEW，全页面切页合成呈现与 1.25.8 便携分享 ZIP 解压启动检查通过 |
+| 本次交付 | 在 GitHub 公开发布源码、美术与音频素材及 1.25.8 便携 ZIP |
+| 当前任务 | [P6-002](tasks/P6-002-github-public-release.md) 处于 REVIEW，源码、素材和公开下载已核对 |
 | 运行入口 | 根目录「团子桌宠」快捷方式，使用团子头像图标。[Windows 使用说明](windows-guide.md) |
-| 版本 | 本地试用版 1.25.8。仓库尚无 Git 标签 |
+| 版本 | [GitHub 便携试用版 v1.25.8](https://github.com/Otoember/Tuanzi/releases/tag/v1.25.8) |
 | 验证边界 | 已解锁并通过单屏 200% 缩放实测；混合 DPI 多屏、干净系统与长时运行待验证 |
 
 ## 待办与待确认
 
-1. 用户审核 P0-001；如需修改继续该任务，审核完成才决定 DONE 和初始提交。
+1. 在 [P0-001](tasks/P0-001-engineering-baseline.md) 的 REVIEW 状态下保留历史验收记录。
 2. 另行批准 OpenViking 项目隔离、非敏感读写探针和自动 Hook 验收；当前闭环未验证。
 3. 可选 Superpowers 安装与加载验收需另行授权。
 4. 多机景况、长期驻留和生产素材逐特征审核保留独立记录。
